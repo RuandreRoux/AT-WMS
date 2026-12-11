@@ -1,0 +1,2762 @@
+[
+ {
+  "code": "AUS_0160",
+  "name": "Acetic Acid (Glacial)",
+  "baseUom": "L",
+  "specificGravity": 1.05,
+  "dgGroup": "ACID",
+  "dgClass": "8",
+  "unNumber": "UN2789",
+  "packingGroup": "II",
+  "dataFlags": [
+   "Dangerous goods data seeded by the WMS team: verify against the SDS"
+  ],
+  "spec": [
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "2.4 - 3.2"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_AMSWS",
+  "name": "Ammonium Sulphate Crystals",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 21.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "S",
+    "name": "Sulphur (S)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 24.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "5.0\u20136.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_BAP",
+  "name": "Boric Acid Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "B",
+    "name": "Boron (B)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 17.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Cl",
+    "name": "Chloride (Cl)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.02,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "5.0\u20136.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "AUS_01022",
+  "name": "Bulk Liquid Additive A",
+  "baseUom": "L",
+  "specificGravity": 1.05,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "3.6 - 4.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Brown"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Brown"
+   }
+  ]
+ },
+ {
+  "code": "AUS_01032",
+  "name": "Bulk Liquid Additive C",
+  "baseUom": "L",
+  "specificGravity": 1.05,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "3.6 - 4.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Brown"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Brown"
+   }
+  ]
+ },
+ {
+  "code": "D_CCF",
+  "name": "Calcium Chloride 77% Flakes",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "Ca",
+    "name": "Calcium (Ca)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 27.8,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "7.0 - 9.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White Flakes"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear, Colourless"
+   }
+  ]
+ },
+ {
+  "code": "AUS_0076",
+  "name": "Calcium Nitrate",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "OXIDISER",
+  "dgClass": "5.1",
+  "unNumber": "UN1454",
+  "packingGroup": "III",
+  "dataFlags": [
+   "Dangerous goods data seeded by the WMS team: verify against the SDS"
+  ],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 15.5,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Ca",
+    "name": "Calcium (Ca)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 18.5,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "5.0 - 7.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_CNP",
+  "name": "Calcium Nitrate Tetrahydrate",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "OXIDISER",
+  "dgClass": "5.1",
+  "unNumber": "UN1454",
+  "packingGroup": "III",
+  "dataFlags": [
+   "Dangerous goods data seeded by the WMS team: verify against the SDS"
+  ],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 11.7,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Ca",
+    "name": "Calcium (Ca)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 15.5,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "5.0 - 7.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "L_CTS",
+  "name": "Calcium Thiosulphate",
+  "baseUom": "L",
+  "specificGravity": 1.23,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "Ca",
+    "name": "Calcium (Ca)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 6.04,
+    "tolerancePct": 20
+   },
+   {
+    "code": "S",
+    "name": "Sulphur (S)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 10.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "6.0 - 8.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear to pale yellow"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear to pale yellow"
+   }
+  ]
+ },
+ {
+  "code": "D_CIT",
+  "name": "Citric Acid Monohydrate",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "2.0 - 2.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_CECP",
+  "name": "Copper EDTA 15% Cu Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "Cu",
+    "name": "Copper (Cu)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 15.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "6.0\u20137.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Blue"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Blue"
+   }
+  ]
+ },
+ {
+  "code": "D_CSPH",
+  "name": "Copper Sulphate Pentahydrate Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": "9",
+  "unNumber": "UN3077",
+  "packingGroup": "III",
+  "dataFlags": [
+   "Dangerous goods data seeded by the WMS team: verify against the SDS"
+  ],
+  "spec": [
+   {
+    "code": "S",
+    "name": "Sulphur (S)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 12.6,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Cu",
+    "name": "Copper (Cu)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 25.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Fe",
+    "name": "Iron (Fe)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.03,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "3.5\u20134.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Blue"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Blue"
+   }
+  ]
+ },
+ {
+  "code": "D_DMP",
+  "name": "Dextrose Monohydrate powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "S",
+    "name": "Sulphur (S)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.08,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Cu",
+    "name": "Copper (Cu)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.0005,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Cl",
+    "name": "Chloride (Cl)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.01,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "5.0\u20136.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "TMP_DPP",
+  "name": "Di-Potassium Phosphate",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [
+   "Missing system code in RAW_DETAILS: temporary code assigned"
+  ],
+  "spec": [
+   {
+    "code": "P",
+    "name": "Phosphorus (P)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 17.6,
+    "tolerancePct": 20
+   },
+   {
+    "code": "P2O5",
+    "name": "Phosphate (P2O5)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 40.304,
+    "tolerancePct": 20
+   },
+   {
+    "code": "K",
+    "name": "Potassium (K)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 44.4,
+    "tolerancePct": 20
+   },
+   {
+    "code": "K2O",
+    "name": "Potash (K2O)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 45.47,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "8.5 - 9.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_DOTP",
+  "name": "Disodium Octaborate Tetrahydrate",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "B",
+    "name": "Boron (B)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 21.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "7.5 - 8.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White powder"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear, Colourless"
+   }
+  ]
+ },
+ {
+  "code": "D_EDTA",
+  "name": "EDTA NA-2",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "4.0 - 6.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White powder"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear, Colourless"
+   }
+  ]
+ },
+ {
+  "code": "L_FAL",
+  "name": "Formic Acid",
+  "baseUom": "L",
+  "specificGravity": 1.2,
+  "dgGroup": "ACID",
+  "dgClass": "8",
+  "unNumber": "UN1779",
+  "packingGroup": "II",
+  "dataFlags": [
+   "Dangerous goods data seeded by the WMS team: verify against the SDS"
+  ],
+  "spec": [
+   {
+    "code": "S",
+    "name": "Sulphur (S)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.001,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Fe",
+    "name": "Iron (Fe)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.0005,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Cl",
+    "name": "Chloride (Cl)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.005,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "2.0\u20133.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_FA",
+  "name": "Fulvic Acid powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "K",
+    "name": "Potassium (K)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 9.69,
+    "tolerancePct": 20
+   },
+   {
+    "code": "K2O",
+    "name": "Potash (K2O)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 9.9235,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "4.0\u20136.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Brown"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Brown"
+   }
+  ]
+ },
+ {
+  "code": "L_GL",
+  "name": "Glycerol",
+  "baseUom": "L",
+  "specificGravity": 1.26,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "6.0\u20137.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_EDDH",
+  "name": "Iron EDDHA 6% Fe Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "Fe",
+    "name": "Iron (Fe)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 6.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "7.0 - 10.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Dark red"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Dark red"
+   }
+  ]
+ },
+ {
+  "code": "D_IEFP",
+  "name": "Iron EDTA 13% Fe Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "Fe",
+    "name": "Iron (Fe)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 13.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "4.0 - 6.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Yellow/Brown Powder"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Yellow"
+   }
+  ]
+ },
+ {
+  "code": "AUS_0345",
+  "name": "Iron Sulphate Heptahydrate (Ferrous)",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "S",
+    "name": "Sulphur (S)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 11.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Fe",
+    "name": "Iron (Fe)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 19.7,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "3.5\u20134.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Pale green"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Light green \u2192 brown"
+   }
+  ]
+ },
+ {
+  "code": "D_FSMP",
+  "name": "Iron Sulphate Monohydrate (Ferrous)",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "S",
+    "name": "Sulphur (S)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 17.2,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Fe",
+    "name": "Iron (Fe)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 30.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "3.5\u20134.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Pale green"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Light green \u2192 brown"
+   }
+  ]
+ },
+ {
+  "code": "385",
+  "name": "Jam Setting Mix",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [
+   "System code \"385\" looks incomplete"
+  ],
+  "spec": [
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "3.0\u20135.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Off-white"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Slightly cloudy"
+   }
+  ]
+ },
+ {
+  "code": "AUS_0098",
+  "name": "Kelpura",
+  "baseUom": "L",
+  "specificGravity": 1.02,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "3.6 - 4.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Brown"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Brown"
+   }
+  ]
+ },
+ {
+  "code": "AUS_0080",
+  "name": "Magnesium Sulphate Heptahydrate Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "Mg",
+    "name": "Magnesium (Mg)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 10.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "S",
+    "name": "Sulphur (S)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 13.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "5.0\u20137.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_MSAP",
+  "name": "Magnesium Sulphate Anhydrous Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "Mg",
+    "name": "Magnesium (Mg)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 19.9,
+    "tolerancePct": 20
+   },
+   {
+    "code": "S",
+    "name": "Sulphur (S)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 26.3,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "5.0\u20137.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_MCH",
+  "name": "Manganese EDTA 13% Mn Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "Mn",
+    "name": "Manganese (Mn)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 13.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "5.0 - 7.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Light pink / Pale brown"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Pale pink"
+   }
+  ]
+ },
+ {
+  "code": "D_MSP",
+  "name": "Manganese Sulphate Monohydrate",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "Mn",
+    "name": "Manganese (Mn)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 13.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "4.0\u20136.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Pink"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Light pink"
+   }
+  ]
+ },
+ {
+  "code": "D_MNP",
+  "name": "Mangnesium Nitrate",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "OXIDISER",
+  "dgClass": "5.1",
+  "unNumber": "UN1474",
+  "packingGroup": "III",
+  "dataFlags": [
+   "Name spelling: \"Mangnesium\" (Magnesium?)",
+   "Dangerous goods data seeded by the WMS team: verify against the SDS"
+  ],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 11.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Mg",
+    "name": "Magnesium (Mg)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 9.5,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "5.0\u20137.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_MAPT",
+  "name": "Mono ammonium phosphate (Technical)",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 12.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "P",
+    "name": "Phosphorus (P)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 26.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "P2O5",
+    "name": "Phosphate (P2O5)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 59.54,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "4.0\u20135.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "AUS_0162",
+  "name": "Mono Potassium Phosphate (MKP) Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "P",
+    "name": "Phosphorus (P)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 22.7,
+    "tolerancePct": 20
+   },
+   {
+    "code": "P2O5",
+    "name": "Phosphate (P2O5)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 51.983,
+    "tolerancePct": 20
+   },
+   {
+    "code": "K",
+    "name": "Potassium (K)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 28.2,
+    "tolerancePct": 20
+   },
+   {
+    "code": "K2O",
+    "name": "Potash (K2O)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 28.8796,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "4.0\u20135.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "L_MEA",
+  "name": "Monoethanolamine (MEA)",
+  "baseUom": "L",
+  "specificGravity": 1.02,
+  "dgGroup": "ALKALI",
+  "dgClass": "8",
+  "unNumber": "UN2491",
+  "packingGroup": "III",
+  "dataFlags": [
+   "Dangerous goods data seeded by the WMS team: verify against the SDS"
+  ],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 22.7,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "10.5\u201311.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "AUS_0456",
+  "name": "Monopropylene Glycol (MPG)",
+  "baseUom": "L",
+  "specificGravity": 1.04,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "6.0\u20138.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "AUS_0264",
+  "name": "Nitric Acid (55%)",
+  "baseUom": "L",
+  "specificGravity": 1.4,
+  "dgGroup": "ACID",
+  "dgClass": "8",
+  "unNumber": "UN2031",
+  "packingGroup": "II",
+  "dataFlags": [
+   "Dangerous goods data seeded by the WMS team: verify against the SDS"
+  ],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 12.2,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "1.0 - 2.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear to pale yellow"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear, Colourless"
+   }
+  ]
+ },
+ {
+  "code": "L_PHA",
+  "name": "Phosphoric acid 85%",
+  "baseUom": "L",
+  "specificGravity": 1.69,
+  "dgGroup": "ACID",
+  "dgClass": "8",
+  "unNumber": "UN1805",
+  "packingGroup": "III",
+  "dataFlags": [
+   "Dangerous goods data seeded by the WMS team: verify against the SDS"
+  ],
+  "spec": [
+   {
+    "code": "P",
+    "name": "Phosphorus (P)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 26.87,
+    "tolerancePct": 20
+   },
+   {
+    "code": "P2O5",
+    "name": "Phosphate (P2O5)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 61.5323,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "1.5 - 2.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear, Colourless"
+   }
+  ]
+ },
+ {
+  "code": "AUS_0363",
+  "name": "Pollinator Additive",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "5.5 - 6.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_PCAR",
+  "name": "Potassium Carbonate",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [
+   "Colour spelling: \"Whate\" (White?)"
+  ],
+  "spec": [
+   {
+    "code": "K",
+    "name": "Potassium (K)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 56.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "K2O",
+    "name": "Potash (K2O)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 57.3496,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "11.0 - 12.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Whate powder"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear, Colourless"
+   }
+  ]
+ },
+ {
+  "code": "D_PCGP",
+  "name": "Potassium Chloride",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "K",
+    "name": "Potassium (K)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 50.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "K2O",
+    "name": "Potash (K2O)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 51.205,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Cl",
+    "name": "Chloride (Cl)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 45.1,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "6.0\u20137.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White/pink"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_PHF",
+  "name": "Potassium Hydroxide",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "ALKALI",
+  "dgClass": "8",
+  "unNumber": "UN1813",
+  "packingGroup": "II",
+  "dataFlags": [
+   "Dangerous goods data seeded by the WMS team: verify against the SDS"
+  ],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.001,
+    "tolerancePct": 20
+   },
+   {
+    "code": "P",
+    "name": "Phosphorus (P)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.002,
+    "tolerancePct": 20
+   },
+   {
+    "code": "P2O5",
+    "name": "Phosphate (P2O5)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.0046,
+    "tolerancePct": 20
+   },
+   {
+    "code": "K",
+    "name": "Potassium (K)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 62.7273,
+    "tolerancePct": 20
+   },
+   {
+    "code": "K2O",
+    "name": "Potash (K2O)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 64.239,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Ca",
+    "name": "Calcium (Ca)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.005,
+    "tolerancePct": 20
+   },
+   {
+    "code": "S",
+    "name": "Sulphur (S)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.002,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Fe",
+    "name": "Iron (Fe)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.001,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Cl",
+    "name": "Chloride (Cl)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.005,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "12.0\u201314.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_PNP",
+  "name": "Potassium Nitrate Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "OXIDISER",
+  "dgClass": "5.1",
+  "unNumber": "UN1486",
+  "packingGroup": "III",
+  "dataFlags": [
+   "Dangerous goods data seeded by the WMS team: verify against the SDS"
+  ],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 13.8,
+    "tolerancePct": 20
+   },
+   {
+    "code": "K",
+    "name": "Potassium (K)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 38.6,
+    "tolerancePct": 20
+   },
+   {
+    "code": "K2O",
+    "name": "Potash (K2O)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 39.5303,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "5.0\u20137.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_PSP",
+  "name": "Potassium Sulphate",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [
+   "Colour spelling: \"Whate\" (White?)"
+  ],
+  "spec": [
+   {
+    "code": "K",
+    "name": "Potassium (K)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 42.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "K2O",
+    "name": "Potash (K2O)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 43.0122,
+    "tolerancePct": 20
+   },
+   {
+    "code": "S",
+    "name": "Sulphur (S)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 16.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "5.0 - 7.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Whate powder"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear, Colourless"
+   }
+  ]
+ },
+ {
+  "code": "L_PTS",
+  "name": "Potassium Thiosulphate",
+  "baseUom": "L",
+  "specificGravity": 1.4619,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "K",
+    "name": "Potassium (K)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 20.7624,
+    "tolerancePct": 20
+   },
+   {
+    "code": "K2O",
+    "name": "Potash (K2O)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 21.2628,
+    "tolerancePct": 20
+   },
+   {
+    "code": "S",
+    "name": "Sulphur (S)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 17.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "6.0\u20138.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "L_PRO",
+  "name": "Proxel GXL Liquid",
+  "baseUom": "L",
+  "specificGravity": 1.13,
+  "dgGroup": "TOXIC",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [
+   "Dangerous goods data seeded by the WMS team: verify against the SDS"
+  ],
+  "spec": [
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "3.0\u20135.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear/yellow"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "AUS_0026",
+  "name": "Qelpo",
+  "baseUom": "L",
+  "specificGravity": 1.05,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "3.6 - 4.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Brown"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Brown"
+   }
+  ]
+ },
+ {
+  "code": "D_SAP",
+  "name": "Salicylic Acid",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "2.5\u20133.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Slightly cloudy"
+   }
+  ]
+ },
+ {
+  "code": "D_SMP",
+  "name": "Sodium Molybdate Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "Mo",
+    "name": "Molybdenum (Mo)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 39.3,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Cl",
+    "name": "Chloride (Cl)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 0.02,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "6.0\u20137.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_STTP",
+  "name": "Sodium Tripolyphosphate Technical Grade (STTP)",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "P",
+    "name": "Phosphorus (P)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 24.909,
+    "tolerancePct": 20
+   },
+   {
+    "code": "P2O5",
+    "name": "Phosphate (P2O5)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 57.0416,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "9.0\u201310.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "AUS_ADDN",
+  "name": "Additive N (Protein Hydrolysate)",
+  "baseUom": "L",
+  "specificGravity": 1.04,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [
+   "System code \"AUS_ADDN (SPH)\" contains a space"
+  ],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 1.15,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "4.0\u20136.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Brown"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Brown"
+   }
+  ]
+ },
+ {
+  "code": "D_UAN32",
+  "name": "UAN-32",
+  "baseUom": "L",
+  "specificGravity": 1.32,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 32.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "6.0\u20137.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_URPG",
+  "name": "Urea Granular",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 46.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "7.0\u20138.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_URLB",
+  "name": "Urea LB",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 46.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "7.0\u20138.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_URPP",
+  "name": "Urea Phosphate Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 17.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "P",
+    "name": "Phosphorus (P)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 19.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "P2O5",
+    "name": "Phosphate (P2O5)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 43.51,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "1.5\u20132.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "D_UPRILS",
+  "name": "Urea Prills",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "N",
+    "name": "Nitrogen (N)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 46.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "7.0\u20138.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "AUS_0333",
+  "name": "Xantham Gum",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [
+   "Name spelling: \"Xantham\" (Xanthan?)"
+  ],
+  "spec": [
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "6.0\u20138.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Cream"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Cloudy/viscous"
+   }
+  ]
+ },
+ {
+  "code": "D_ZEZP",
+  "name": "Zinc EDTA 15% Zn Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": null,
+  "unNumber": null,
+  "packingGroup": null,
+  "dataFlags": [],
+  "spec": [
+   {
+    "code": "Zn",
+    "name": "Zinc (Zn)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 15.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "6.0\u20137.0"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ },
+ {
+  "code": "TMP_ZSHP",
+  "name": "Zinc Sulfate Heptahydrate Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": "9",
+  "unNumber": "UN3077",
+  "packingGroup": "III",
+  "dataFlags": [
+   "System code in RAW_DETAILS is a description (\"Zinc Sulphate Heptahydrate Powder in Kg\"): temporary code assigned",
+   "Colour spelling: \"Whate\" (White?)",
+   "Dangerous goods data seeded by the WMS team: verify against the SDS"
+  ],
+  "spec": [
+   {
+    "code": "S",
+    "name": "Sulphur (S)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 10.5,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Zn",
+    "name": "Zinc (Zn)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 21.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "4.0 - 5.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Whate powder"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear, Colourless"
+   }
+  ]
+ },
+ {
+  "code": "TMP_ZSMP",
+  "name": "Zinc Sulphate Monohydrate Powder",
+  "baseUom": "kg",
+  "specificGravity": 1.0,
+  "dgGroup": "GENERAL",
+  "dgClass": "9",
+  "unNumber": "UN3077",
+  "packingGroup": "III",
+  "dataFlags": [
+   "System code in RAW_DETAILS is a description (\"Zinc Sulphate Monohydrate Powder in Kg\"): temporary code assigned",
+   "Dangerous goods data seeded by the WMS team: verify against the SDS"
+  ],
+  "spec": [
+   {
+    "code": "S",
+    "name": "Sulphur (S)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 17.1,
+    "tolerancePct": 20
+   },
+   {
+    "code": "Zn",
+    "name": "Zinc (Zn)",
+    "unit": "%",
+    "kind": "NUMERIC",
+    "target": 34.0,
+    "tolerancePct": 20
+   },
+   {
+    "code": "PH_1PCT",
+    "name": "pH (1% solution)",
+    "unit": "pH",
+    "kind": "RANGE",
+    "expectedText": "4.0\u20135.5"
+   },
+   {
+    "code": "COLOUR_AS_RECEIVED",
+    "name": "Colour as received",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "White"
+   },
+   {
+    "code": "COLOUR_1PCT",
+    "name": "Colour (1% solution)",
+    "unit": "",
+    "kind": "TEXT",
+    "expectedText": "Clear"
+   }
+  ]
+ }
+]
