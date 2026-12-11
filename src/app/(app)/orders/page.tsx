@@ -48,7 +48,7 @@ export default async function OrdersPage({ searchParams }: { searchParams: Promi
         subtitle="Purchase orders from order to receipt, with shipping milestones for global imports."
         actions={
           <>
-            <a className="btn btn-ghost" href={`/api/export/pos?view=${view}`}>
+            <a className="btn btn-ghost" download href={`/api/export/pos?view=${view}`}>
               Export CSV
             </a>
             <Link className="btn btn-ghost" href="/orders/shipments">

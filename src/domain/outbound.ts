@@ -163,3 +163,24 @@ export async function shipSalesOrder(
     return shipment;
   });
 }
+
+/** Cancels an order that has not shipped: open picks are cancelled and staged stock is freed. */
+export async function cancelSalesOrder(ctx: Ctx, id: string, input: { reason: string }) {
+  requirePerm(ctx, "ship");
+  if (!input.reason?.trim()) throw new DomainError("REASON", "Give a reason");
+  await withTransaction(ctx.db, async (session) => {
+    const c = col(ctx.db);
+    const so = await c.salesOrders.findOne({ _id: oid(id, "Sales order"), siteId: ctx.site._id }, { session });
+    if (!so) throw notFound("Sales order");
+    if (so.status === "SHIPPED" || so.status === "CANCELLED") throw new DomainError("SO_STATE", `Order is ${so.status.toLowerCase()}`);
+    const open = await c.tasks.find({ refId: so._id, type: "PICK", status: { $in: ["OPEN", "IN_PROGRESS"] } }, { session }).toArray();
+    for (const t of open) await cancelPickTaskInTxn(ctx, t, session);
+    await c.lpns.updateMany(
+      { "reservedFor.refId": so._id, status: "STAGED" },
+      { $set: { status: "STORED", reservedFor: null, allocatedQty: 0, updatedAt: new Date() }, $inc: { version: 1 } },
+      { session },
+    );
+    await c.salesOrders.updateOne({ _id: so._id }, { $set: { status: "CANCELLED", updatedAt: new Date() }, $inc: { version: 1 } }, { session });
+    await audit(ctx, { action: "SO_CANCELLED", entityType: "SALES_ORDER", entityId: so._id, entityCode: so.code, details: { reason: input.reason } }, session);
+  });
+}

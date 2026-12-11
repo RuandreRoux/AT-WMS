@@ -104,6 +104,24 @@ export function sampleLabel(s: SampleDoc): LabelModel {
   };
 }
 
+/** A "RELEASED" status sticker for a batch, applied over the quarantine banner after QC release. */
+export function releasedLabel(lot: LotDoc, releasedBy: string | null, releasedAt: Date | null): LabelModel {
+  return {
+    kind: "LPN",
+    code: lot.code,
+    title: lot.qcStatus === "RELEASED" ? "RELEASED" : lot.qcStatus.replace("_", " "),
+    subtitle: `${lot.itemCode} ${lot.itemName}`,
+    fields: [
+      { label: "AT batch", value: lot.code, big: true },
+      { label: "Supplier batch", value: lot.supplierBatch ?? "-" },
+      { label: "Released by", value: releasedBy ?? "-" },
+      { label: "Released on", value: d(releasedAt) },
+      { label: "Expiry", value: d(lot.expiryDate) },
+    ],
+    banner: lot.qcStatus === "RELEASED" ? { text: "QC RELEASED: OK TO USE", tone: "ok" } : { text: "NOT RELEASED: DO NOT USE", tone: "danger" },
+  };
+}
+
 // ---------------------------------------------------------------- ZPL
 
 const zplText = (s: string) => s.replace(/[\^~\\]/g, " ").replace(/[^\x20-\x7E]/g, "?");
