@@ -1,0 +1,392 @@
+@import "tailwindcss";
+
+/* Agri Technovation brand tokens */
+@theme {
+  --color-brand: #006838;
+  --color-brand-50: #f2f8f4;
+  --color-brand-100: #e6f1eb;
+  --color-brand-800: #00542d;
+  --color-brand-900: #003d21;
+  --color-sea: #00816a;
+  --color-sea-100: #e0f0ec;
+  --color-sea-800: #005c4b;
+  --color-lime: #8dc63f;
+  --color-lime-100: #f0f7e2;
+  --color-lime-700: #6fa02f;
+  --color-ink-50: #f7f8f6;
+  --color-ink-100: #eceeec;
+  --color-ink-200: #d4d8d5;
+  --color-ink-400: #8a928d;
+  --color-ink-600: #4a5550;
+  --color-ink-800: #1e2b23;
+  --color-ink-900: #0f1f16;
+  --color-warn: #d98a00;
+  --color-danger: #b5372a;
+
+  --font-display: "Montserrat Variable", "Montserrat", system-ui, sans-serif;
+  --font-body: "Open Sans Variable", "Open Sans", system-ui, sans-serif;
+
+  --shadow-card: 0 2px 8px rgba(15, 31, 22, 0.06);
+  --shadow-lift: 0 8px 24px rgba(15, 31, 22, 0.08);
+  --shadow-modal: 0 16px 48px rgba(15, 31, 22, 0.12);
+
+  --ease-brand: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* The width from which a checklist line fits on a single row. */
+  --breakpoint-wide: 80rem;
+}
+
+html {
+  background: var(--color-ink-50);
+}
+
+body {
+  color: var(--color-ink-800);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@layer components {
+  .caps {
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-ink-600);
+  }
+
+  .card {
+    background: #fff;
+    border: 1px solid var(--color-ink-100);
+    border-radius: 8px;
+    box-shadow: var(--shadow-card);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 36px;
+    padding: 0 16px;
+    border-radius: 4px;
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 180ms var(--ease-brand), color 180ms var(--ease-brand),
+      border-color 180ms var(--ease-brand);
+  }
+  .btn:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+  .btn:disabled {
+    background: var(--color-ink-200);
+    border-color: var(--color-ink-200);
+    color: var(--color-ink-400);
+    cursor: not-allowed;
+  }
+  .btn-primary {
+    background: var(--color-brand);
+    color: #fff;
+    border: 1px solid var(--color-brand);
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: var(--color-sea);
+    border-color: var(--color-sea);
+  }
+  .btn-ghost {
+    background: #fff;
+    color: var(--color-brand);
+    border: 1px solid var(--color-ink-200);
+  }
+  .btn-ghost:hover:not(:disabled) {
+    background: var(--color-brand-50);
+    border-color: var(--color-brand);
+  }
+  .btn-icon {
+    width: 36px;
+    padding: 0;
+  }
+
+  .input {
+    height: 36px;
+    width: 100%;
+    padding: 0 12px;
+    background: #fff;
+    border: 1px solid var(--color-ink-200);
+    border-radius: 4px;
+    color: var(--color-ink-800);
+    font-size: 14px;
+    transition: border-color 180ms var(--ease-brand), box-shadow 180ms var(--ease-brand);
+  }
+  textarea.input {
+    height: auto;
+    padding: 8px 12px;
+    line-height: 1.4;
+  }
+  .input::placeholder {
+    color: var(--color-ink-400);
+  }
+  .input:focus {
+    outline: none;
+    border-color: var(--color-brand);
+    box-shadow: 0 0 0 3px rgba(0, 104, 56, 0.14);
+  }
+  .input:disabled {
+    background: var(--color-ink-50);
+    color: var(--color-ink-600);
+    cursor: not-allowed;
+  }
+
+  .check {
+    width: 20px;
+    height: 20px;
+    flex: none;
+    accent-color: var(--color-brand);
+    cursor: pointer;
+  }
+  .check:disabled {
+    cursor: not-allowed;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn:active:not(:disabled) {
+    transform: none;
+  }
+}
+
+/* Slow, quiet motion for the sign-in and loading screens. */
+@keyframes backdrop-drift {
+  from {
+    transform: scale(1.08) translateX(-1.5%);
+  }
+  to {
+    transform: scale(1) translateX(0);
+  }
+}
+.backdrop-drift {
+  animation: backdrop-drift 24s var(--ease-brand) both;
+}
+
+@keyframes loading-slide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(300%);
+  }
+}
+.loading-slide {
+  animation: loading-slide 1.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise-in {
+  animation: rise-in 320ms var(--ease-brand) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .backdrop-drift,
+  .rise-in {
+    animation: none;
+  }
+  .loading-slide {
+    animation-duration: 2.8s;
+  }
+}
+
+/* ------------------------------------------------------------------ WMS additions */
+@layer components {
+  .tbl {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  .tbl th {
+    position: sticky;
+    top: 0;
+    background: var(--color-ink-50);
+    text-align: left;
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-ink-600);
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--color-ink-200);
+    white-space: nowrap;
+  }
+  .tbl td {
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--color-ink-100);
+    vertical-align: top;
+  }
+  .tbl tbody tr:hover {
+    background: var(--color-brand-50);
+  }
+  .tbl .num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12.5px;
+  }
+  .link {
+    color: var(--color-brand);
+    font-weight: 600;
+  }
+  .link:hover {
+    text-decoration: underline;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    height: 22px;
+    padding: 0 8px;
+    border-radius: 999px;
+    font-family: var(--font-display);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .pill-ok {
+    background: var(--color-brand-100);
+    color: var(--color-brand-800);
+  }
+  .pill-warn {
+    background: #fdf1dc;
+    color: #8a5800;
+  }
+  .pill-danger {
+    background: #f7e1de;
+    color: var(--color-danger);
+  }
+  .pill-info {
+    background: var(--color-sea-100);
+    color: var(--color-sea-800);
+  }
+  .pill-muted {
+    background: var(--color-ink-100);
+    color: var(--color-ink-600);
+  }
+  .btn-danger {
+    background: var(--color-danger);
+    color: #fff;
+    border: 1px solid var(--color-danger);
+  }
+  .btn-danger:hover:not(:disabled) {
+    background: #9a2c21;
+  }
+  .btn-sm {
+    height: 28px;
+    padding: 0 10px;
+    font-size: 11px;
+  }
+  .stat {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--color-ink-900);
+  }
+  .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 34px;
+    padding: 0 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-ink-600);
+  }
+  .nav-link:hover {
+    background: var(--color-brand-50);
+    color: var(--color-brand);
+  }
+  .nav-link[aria-current="page"] {
+    background: var(--color-brand-100);
+    color: var(--color-brand-800);
+  }
+  select.input {
+    padding-right: 28px;
+  }
+}
+
+/* Scanner result screens: the whole screen says yes or no. */
+.scan-ok {
+  background: var(--color-brand);
+  color: #fff;
+}
+.scan-block {
+  background: var(--color-danger);
+  color: #fff;
+}
+.scan-warn {
+  background: var(--color-warn);
+  color: #fff;
+}
+@keyframes flash-in {
+  from {
+    opacity: 0.4;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.flash-in {
+  animation: flash-in 220ms var(--ease-brand) both;
+}
+
+/* Printing: labels are 100 x 150 mm, one per page. */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  html,
+  body {
+    background: #fff;
+  }
+}
+.label-page {
+  width: 100mm;
+  height: 150mm;
+  padding: 5mm;
+  background: #fff;
+  color: #000;
+  overflow: hidden;
+  page-break-after: always;
+  break-after: page;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+}
