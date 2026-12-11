@@ -11,7 +11,11 @@ const MAX = 15 * 1024 * 1024;
 
 /** Uploads a COA or photo to Vercel Blob and records it against a batch, inspection or shipment. */
 export const POST = route(async ({ ctx }, req) => {
-  if (!process.env.BLOB_READ_WRITE_TOKEN) return fail(501, "File storage is not set up yet (BLOB_READ_WRITE_TOKEN)", "NO_STORAGE");
+  // A Blob store connected on Vercel sets BLOB_STORE_ID (OIDC auth); older connections and local
+  // development use BLOB_READ_WRITE_TOKEN. @vercel/blob picks up whichever is present.
+  if (!process.env.BLOB_STORE_ID && !process.env.BLOB_READ_WRITE_TOKEN) {
+    return fail(501, "File storage is not set up yet: connect a Vercel Blob store to the project and redeploy", "NO_STORAGE");
+  }
   const form = await req.formData();
   const file = form.get("file");
   const kind = String(form.get("kind") ?? "DOCUMENT") as AttachmentDoc["kind"];

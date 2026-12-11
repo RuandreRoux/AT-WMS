@@ -30,8 +30,8 @@ export default async function Quality({ searchParams }: { searchParams: Promise<
     <>
       <PageHeader title="Quality" subtitle="Incoming inspections against the QC-INC form. Nothing can be picked, consumed or shipped until QC releases it." />
       <div className="mb-4 grid grid-cols-2 gap-3 md:grid-cols-5">
-        <Stat label="Batches in quarantine" value={quarantineLots} tone={quarantineLots ? "warn" : undefined} />
-        <Stat label="Batches on hold" value={onHold} tone={onHold ? "danger" : undefined} />
+        <Stat label="Batches in quarantine" value={quarantineLots} href="/inventory/lots?qc=QUARANTINE" tone={quarantineLots ? "warn" : undefined} />
+        <Stat label="Batches on hold" value={onHold} href="/inventory/lots?qc=ON_HOLD" tone={onHold ? "danger" : undefined} />
         <Stat label="Active holds" value={holds} href="/quality/holds" />
         <Stat label="Blocked scans (7 days)" value={blocked} href="/quality/blocked" tone={blocked ? "danger" : undefined} />
         <Stat label="Samples due for disposal" value={retDue} href="/quality/samples?tab=due" />
