@@ -412,11 +412,11 @@ body {
 }
 .label-page .bc svg {
   width: 100%;
-  height: 22mm;
+  height: 20mm;
 }
 .label-page .qr svg {
-  width: 24mm;
-  height: 24mm;
+  width: 20mm;
+  height: 20mm;
 }
 .label-sheet {
   display: flex;

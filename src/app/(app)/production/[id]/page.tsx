@@ -159,7 +159,7 @@ export default async function MoPage({ params }: { params: Promise<{ id: string 
                           className="btn btn-sm btn-ghost"
                           url={`/api/production/${mo._id}/check`}
                           body={{ code: ch.code }}
-                          fields={ch.lower != null || ch.upper != null ? [{ name: "value", label: `${ch.name} (${ch.unit})`, type: "number", required: true, step: "any" }] : [{ name: "text", label: `${ch.name}: expected "${ch.expectedText}" (or type PASS)`, type: "text", required: true }]}
+                          fields={ch.lower != null || ch.upper != null ? [{ name: "value", label: ch.unit ? `${ch.name} (${ch.unit})` : ch.name, type: "number", required: true, step: "any" }] : [{ name: "text", label: `${ch.name}: expected "${ch.expectedText}" (or type PASS)`, type: "text", required: true }]}
                           submitLabel="Save"
                         />
                       )}

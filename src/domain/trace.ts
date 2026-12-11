@@ -8,7 +8,7 @@
  */
 import type { ObjectId } from "mongodb";
 import { col } from "@/db/collections";
-import type { GenealogyDoc, LotDoc, ShipmentDoc } from "@/db/types";
+import type { GenealogyDoc, ItemType, LotDoc, ShipmentDoc } from "@/db/types";
 import { DomainError, escapeRegex, type Ctx } from "./context";
 
 export interface TraceLot {
@@ -150,6 +150,7 @@ export interface SearchHit {
   label: string;
   detail: string;
   lotId: string;
+  itemType: ItemType;
 }
 
 /** Finds batches from anything printed on a label or document. */
@@ -159,8 +160,8 @@ export async function traceSearch(ctx: Ctx, q: string): Promise<SearchHit[]> {
   if (term.length < 2) return [];
   const up = term.toUpperCase();
   const hits: SearchHit[] = [];
-  const lpn = await c.lpns.findOne({ code: up });
-  if (lpn) hits.push({ kind: "LPN", label: lpn.code, detail: `${lpn.itemName} · batch ${lpn.lotCode}`, lotId: lpn.lotId.toHexString() });
+  const lpn = await c.lpns.findOne({ code: up, siteId: ctx.site._id });
+  if (lpn) hits.push({ kind: "LPN", label: lpn.code, detail: `${lpn.itemName} · batch ${lpn.lotCode}`, lotId: lpn.lotId.toHexString(), itemType: lpn.itemType });
   const rx = { $regex: `^${escapeRegex(term)}`, $options: "i" };
   const lots = await c.lots.find({ siteId: ctx.site._id, $or: [{ code: rx }, { supplierBatch: rx }] }).limit(25).toArray();
   for (const l of lots) {
@@ -170,12 +171,13 @@ export async function traceSearch(ctx: Ctx, q: string): Promise<SearchHit[]> {
       label: bySupplier ? `${l.supplierBatch} → ${l.code}` : l.code,
       detail: `${l.itemName}${l.supplierName ? ` · ${l.supplierName}` : ""} · ${l.qcStatus}`,
       lotId: l._id.toHexString(),
+      itemType: l.itemType,
     });
   }
   const po = await c.purchaseOrders.findOne({ siteId: ctx.site._id, poNumber: up });
   if (po) {
     const poLots = await c.lots.find({ poId: po._id }).toArray();
-    for (const l of poLots) hits.push({ kind: "PO", label: `${po.poNumber} → ${l.code}`, detail: `${l.itemName} · ${l.supplierBatch ?? ""}`, lotId: l._id.toHexString() });
+    for (const l of poLots) hits.push({ kind: "PO", label: `${po.poNumber} → ${l.code}`, detail: `${l.itemName} · ${l.supplierBatch ?? ""}`, lotId: l._id.toHexString(), itemType: l.itemType });
   }
   const seen = new Set<string>();
   return hits.filter((h) => (seen.has(h.kind + h.lotId) ? false : (seen.add(h.kind + h.lotId), true)));

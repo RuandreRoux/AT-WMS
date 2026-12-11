@@ -31,7 +31,7 @@ export async function POST(req: Request) {
     if (await blocked(db, key, 10)) return fail(429, "Too many attempts. Try again in 15 minutes.", "THROTTLED");
     if (!bearerMatches(req, process.env.SETUP_TOKEN)) {
       await bump(db, key);
-      return fail(process.env.SETUP_TOKEN ? 401 : 404, process.env.SETUP_TOKEN ? "Wrong set-up token" : "Set-up is not enabled", "UNAUTHORIZED");
+      return fail(process.env.SETUP_TOKEN ? 403 : 404, process.env.SETUP_TOKEN ? "Wrong set-up token" : "Set-up is not enabled (SETUP_TOKEN is not configured)", "FORBIDDEN");
     }
     const input = Input.parse(await req.json().catch(() => ({})));
     const migrations = await migrate(db);

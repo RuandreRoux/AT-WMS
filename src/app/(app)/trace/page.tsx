@@ -70,10 +70,12 @@ export default async function Trace({ searchParams }: { searchParams: Promise<Re
   const ctx = await pageCtxWith("trace.view");
   const params = await searchParams;
   const q = sp(params, "q").trim();
-  const lotId = sp(params, "lot");
-  const dir = sp(params, "dir") === "forward" ? "forward" : "backward";
   const tz = ctx.site.timezone;
   const hits = q ? await traceSearch(ctx, q) : [];
+  // One match: open its trace straight away (forward for raw materials, a recall; back for products).
+  const only = !sp(params, "lot") && new Set(hits.map((h) => h.lotId)).size === 1 ? hits[0] : null;
+  const lotId = sp(params, "lot") || only?.lotId || "";
+  const dir = (sp(params, "dir") || (only && ["RAW", "PACKAGING"].includes(only.itemType) ? "forward" : "")) === "forward" ? "forward" : "backward";
   const result = lotId && ObjectId.isValid(lotId) ? await trace(ctx, new ObjectId(lotId), dir).catch(() => null) : null;
   const fgLots = result ? result.lots.filter((l) => l.itemType === "FG") : [];
   const customers = result ? [...new Set(result.shipments.map((s) => s.customerName))] : [];

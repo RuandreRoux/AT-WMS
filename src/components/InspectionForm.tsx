@@ -86,6 +86,7 @@ export function InspectionForm(p: Props) {
       setVersion(r.version);
       setDirty(false);
       setMsg({ tone: "ok", text: "Saved" });
+      router.refresh();
       return true;
     } catch (e) {
       setMsg({ tone: "err", text: e instanceof Error ? e.message : "Could not save" });

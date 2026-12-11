@@ -14,20 +14,20 @@ export function LabelView({ m }: { m: LabelModel }) {
         </div>
         <div className="qr shrink-0" dangerouslySetInnerHTML={{ __html: qr }} />
       </div>
-      <div className="bc my-[3mm]" dangerouslySetInnerHTML={{ __html: code128 }} />
-      <div style={{ textAlign: "center", fontFamily: "monospace", fontSize: "14pt", fontWeight: 700, marginTop: "-2mm", marginBottom: "2mm" }}>{m.code}</div>
-      <dl style={{ display: "grid", gridTemplateColumns: "32mm 1fr", rowGap: "1.2mm", columnGap: "2mm", fontSize: "10.5pt" }}>
+      <div className="bc mt-[2mm] mb-[1mm]" dangerouslySetInnerHTML={{ __html: code128 }} />
+      <div style={{ textAlign: "center", fontFamily: "monospace", fontSize: "13pt", fontWeight: 700, marginBottom: "2mm" }}>{m.code}</div>
+      <dl style={{ display: "grid", gridTemplateColumns: "30mm 1fr", rowGap: "0.6mm", columnGap: "2mm", fontSize: "9.5pt", lineHeight: 1.25 }}>
         {m.fields.map((f) => (
           <div key={f.label} style={{ display: "contents" }}>
             <dt style={{ color: "#333" }}>{f.label}</dt>
-            <dd style={{ fontWeight: f.big ? 800 : 600, fontSize: f.big ? "14pt" : undefined, wordBreak: "break-word" }}>{f.value}</dd>
+            <dd style={{ fontWeight: f.big ? 800 : 600, fontSize: f.big ? "12.5pt" : undefined, wordBreak: "break-word" }}>{f.value}</dd>
           </div>
         ))}
       </dl>
       <div style={{ flex: 1 }} />
       {m.dg && (
-        <div style={{ border: "0.8mm solid #000", padding: "1.5mm 2mm", fontSize: "10pt", fontWeight: 700, marginBottom: "2mm" }}>
-          DANGEROUS GOODS {m.dg.class ? `· Class ${m.dg.class}` : ""} {m.dg.un ? `· UN ${m.dg.un}` : ""} {m.dg.pg ? `· PG ${m.dg.pg}` : ""} · {m.dg.group}
+        <div style={{ border: "0.8mm solid #000", padding: "1.5mm 2mm", fontSize: "9.5pt", fontWeight: 700, marginBottom: "1.5mm", marginTop: "2mm" }}>
+          DANGEROUS GOODS {m.dg.class ? `· Class ${m.dg.class}` : ""} {m.dg.un ? `· UN ${m.dg.un.replace(/^UN\s*/i, "")}` : ""} {m.dg.pg ? `· PG ${m.dg.pg}` : ""} · {m.dg.group}
         </div>
       )}
       {m.footer && <div style={{ fontSize: "8.5pt", color: "#333", borderTop: "0.3mm solid #000", paddingTop: "1mm" }}>{m.footer}</div>}
