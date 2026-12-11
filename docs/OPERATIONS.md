@@ -8,7 +8,7 @@ How to run, deploy, set up and look after AT-WMS. For how the data is organised,
 |---|---|---|
 | App | Vercel project `at-wms`, functions in `syd1` (Sydney) | `npm run dev` on http://localhost:3000 |
 | Database | MongoDB Atlas project **Agri WMS**, cluster `at-wms` (AWS Sydney, `AP_SOUTHEAST_2`), database `agri_wms` | MongoDB 7+ as a single-node replica set (transactions need a replica set) |
-| Files (COA PDFs, photos) | Vercel Blob store linked to the project | Optional: without a Blob token, uploads are switched off with a clear message |
+| Files (COA PDFs, photos) | Vercel Blob store linked to the project | Optional: without a Blob store, uploads are switched off with a clear message |
 | Nightly job | Vercel Cron, 15:17 UTC (01:17 AEST) | `curl -H "Authorization: Bearer $CRON_SECRET" localhost:3000/api/cron/nightly` |
 
 The function region is next to the database on purpose: every scan is one or more database round trips, and the scanner should answer in well under a second.
@@ -21,7 +21,8 @@ The function region is next to the database on purpose: every scan is one or mor
 | `MONGODB_DB` | yes | `agri_wms` |
 | `SETUP_TOKEN` | for first run | Long random string. Protects `/setup` (migrations, base data, first admin). Remove it after set-up if you want set-up disabled entirely. |
 | `CRON_SECRET` | yes on Vercel | Long random string. Vercel Cron sends it as `Authorization: Bearer …` to `/api/cron/nightly`; anything else gets 401. |
-| `BLOB_READ_WRITE_TOKEN` | optional | Set automatically when a Vercel Blob store is connected to the project. Enables COA and photo uploads. |
+| `BLOB_STORE_ID` | optional | Set automatically when a Vercel Blob store is connected to the project. Enables COA and photo uploads; Vercel authenticates the app with OIDC, so no token is stored. |
+| `BLOB_READ_WRITE_TOKEN` | optional | Only for local development, or a store connected the older way: the store's read-write token. Either this or `BLOB_STORE_ID` enables uploads. |
 
 Generate the random values with `openssl rand -base64 32`.
 
@@ -40,7 +41,7 @@ Generate the random values with `openssl rand -base64 32`.
 
 1. Vercel › Add New › Project › import `RuandreRoux/AT-WMS`. Framework: Next.js (detected). Leave build settings as default.
 2. Settings › Environment Variables: add the variables from section 2 for **Production** (and Preview if you use preview deployments against a separate database).
-3. Storage › Create › **Blob** › connect it to `at-wms`. This adds `BLOB_READ_WRITE_TOKEN`.
+3. Storage › Create › **Blob** (access: Public) › connect it to `at-wms`. This adds `BLOB_STORE_ID`. Redeploy so the app picks it up.
 4. `vercel.json` already pins functions to `syd1` and registers the nightly cron.
 5. Every push to `main` deploys to production. Pull requests get preview deployments.
 
