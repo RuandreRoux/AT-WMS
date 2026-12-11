@@ -314,6 +314,87 @@ async function main() {
       assert(/Dimbulah|AU-DB/.test(text), "dashboard should show the pilot site");
     });
 
+    // ------------------------------------------------------------------ asking for an account
+    const NEWBIE = { username: "e2e.newbie", name: "Nora Newbie", email: "nora@example.com", password: "Newbie-Pass-789!" };
+    await check("sign-in screen shows the warehouse icon, on desktop and phone", async () => {
+      const anon = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+      const ap = await anon.newPage();
+      await ap.goto(`${BASE}/login`);
+      await ap.locator("svg.lucide-warehouse").waitFor();
+      await ap.waitForTimeout(700); // let the fade-in finish
+      await ap.screenshot({ path: join(shots, "01a-login.png") });
+      await anon.close();
+      const phone = await browser.newContext({ ...devices["Pixel 7"] });
+      const pp = await phone.newPage();
+      await pp.goto(`${BASE}/login`);
+      await pp.locator("svg.lucide-warehouse").waitFor();
+      await pp.waitForTimeout(700);
+      await pp.screenshot({ path: join(shots, "01b-login-phone.png") });
+      await phone.close();
+    });
+    await check("someone asks for an account; it waits for approval and cannot sign in yet", async () => {
+      const anon = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+      const ap = await anon.newPage();
+      await ap.goto(`${BASE}/login`);
+      await ap.getByRole("button", { name: "Create your account" }).click();
+      await ap.locator('input[name="name"]').fill(NEWBIE.name);
+      await ap.locator('input[name="username"]').fill(NEWBIE.username);
+      await ap.locator('input[name="email"]').fill(NEWBIE.email);
+      await choose(ap.locator('select[name="site"]'), /^AU-DB/);
+      await ap.locator('input[autocomplete="new-password"]').nth(0).fill(NEWBIE.password);
+      await ap.locator('input[autocomplete="new-password"]').nth(1).fill(NEWBIE.password);
+      await ap.screenshot({ path: join(shots, "01c-signup.png") });
+      await ap.getByRole("button", { name: "Create account" }).click();
+      await ap.getByText("waiting for approval").waitFor();
+      await ap.getByRole("button", { name: "Back to sign in" }).click();
+      await ap.locator('input[name="username"]').fill(NEWBIE.username);
+      await ap.locator('input[type="password"]').fill(NEWBIE.password);
+      await ap.getByRole("button", { name: "Sign in" }).click();
+      await ap.getByText("Your account is waiting for approval").waitFor();
+      const u = await db.collection("users").findOne({ username: NEWBIE.username });
+      assert(u?.pending === true && u.active === false && u.role === "VIEWER", "sign-up is a locked, pending Viewer");
+      await anon.close();
+    });
+    await check("the administrator sees the sign-up, approves it with a role, and the person signs in", async () => {
+      await visit(page, "/admin/users");
+      await page.getByText("Waiting for Approval (1)").waitFor();
+      const badge = await page.locator("nav a[href='/admin']").first().innerText();
+      assert(/\b1\b/.test(badge), `Admin menu should show 1 waiting, got "${badge}"`);
+      await page.screenshot({ path: join(shots, "01d-users-approval.png") });
+      await action(page, "Approve", { Role: "Warehouse operator" }, "Approve");
+      const u = await db.collection("users").findOne({ username: NEWBIE.username });
+      assert(u && !u.pending && u.active && u.role === "WAREHOUSE_OPERATOR", "approved as warehouse operator");
+      const ctx2 = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+      const np = await ctx2.newPage();
+      await np.goto(`${BASE}/login`);
+      await np.locator('input[name="username"]').fill(NEWBIE.username);
+      await np.locator('input[type="password"]').fill(NEWBIE.password);
+      await np.getByRole("button", { name: "Sign in" }).click();
+      // Their own password: straight in, no forced change.
+      await np.waitForURL((x) => x.pathname === "/");
+      await ctx2.close();
+    });
+    await check("reset password gives a readable temporary password and forces a change", async () => {
+      await visit(page, "/admin/users");
+      await page.getByRole("button", { name: `Reset password for ${NEWBIE.name}` }).click();
+      const dlg = page.getByRole("dialog");
+      await dlg.getByRole("button", { name: "Reset password" }).click();
+      const code = dlg.locator("code");
+      await code.waitFor();
+      const temp = (await code.innerText()).trim();
+      assert(/^[A-Z][a-z]{3}-[a-z]{4}-\d\d[a-z]\d$/.test(temp), `temporary password format: ${temp}`);
+      await dlg.getByRole("button", { name: "Close", exact: true }).filter({ hasText: "Close" }).click();
+      await page.getByText("TEMPORARY PASSWORD").first().waitFor();
+      const ctx2 = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+      const np = await ctx2.newPage();
+      await np.goto(`${BASE}/login`);
+      await np.locator('input[name="username"]').fill(NEWBIE.username);
+      await np.locator('input[type="password"]').fill(temp);
+      await np.getByRole("button", { name: "Sign in" }).click();
+      await np.waitForURL(/\/password/);
+      await ctx2.close();
+    });
+
     // ------------------------------------------------------------------ every page renders
     const pages = [
       "/orders", "/orders/new", "/orders/import", "/orders/shipments", "/receiving", "/receiving?unplanned=1",
@@ -488,16 +569,18 @@ async function main() {
       await action(page, "Operator sign-off", {}, "Sign off");
       // Four-eyes: the person who verifies cannot be the one who signed off.
       await visit(page, "/admin/users");
-      await action(page, "New user", { Username: SUP.username, "Full name": SUP.name, Role: "Production supervisor", "Temporary password": "Temp-Pass-123!" }, "Create user");
+      const created = await action(page, "Add user", { Username: SUP.username, "Full name": SUP.name, Role: "Production supervisor" }, "Create user");
+      const temp = created?.match(/[A-Z][a-z]{3}-[a-z]{4}-\d\d[a-z]\d/)?.[0];
+      assert(temp, `the new user's temporary password is shown once: ${created}`);
       const supCtx = await browser.newContext({ viewport: { width: 1280, height: 860 } });
       const sp = await supCtx.newPage();
       await sp.goto(`${BASE}/login`);
       await sp.getByLabel("Username").fill(SUP.username);
-      await sp.locator('input[type="password"]').fill("Temp-Pass-123!");
+      await sp.locator('input[type="password"]').fill(temp);
       await sp.getByRole("button", { name: "Sign in" }).click();
       await sp.waitForURL(/\/password/);
       const pw = sp.locator('input[type="password"]');
-      await pw.nth(0).fill("Temp-Pass-123!");
+      await pw.nth(0).fill(temp);
       await pw.nth(1).fill(SUP.password);
       await pw.nth(2).fill(SUP.password);
       await sp.getByRole("button", { name: "Save password" }).click();

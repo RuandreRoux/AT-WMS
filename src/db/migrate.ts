@@ -1,4 +1,5 @@
-import type { Db } from "mongodb";
+import { BSON, type Db } from "mongodb";
+import { DomainError } from "@/domain/context";
 import { COLLECTIONS } from "./schema";
 
 /** Bump when COLLECTIONS changes in a way that should be recorded as a new migration. */
@@ -14,11 +15,37 @@ export interface MigrationReport {
 /**
  * Brings the database in line with src/db/schema.ts. Safe to run any number of times:
  *  - creates missing collections with their validator;
- *  - re-applies the validator to existing ones (collMod);
+ *  - re-applies the validator to existing ones whose validator differs (collMod), so a re-run with
+ *    nothing to change needs no more than readWrite;
  *  - creates missing indexes (existing indexes with the same name are left alone).
  */
+interface CollectionOptions {
+  validator?: unknown;
+  validationLevel?: string;
+  validationAction?: string;
+}
+
+const canonical = (v: unknown) => BSON.EJSON.stringify(v ?? null, { relaxed: false });
+
+/** True when the collection already has exactly these rules. */
+function sameRules(options: CollectionOptions, validator: unknown): boolean {
+  return (
+    canonical(options.validator) === canonical(validator) &&
+    (options.validationLevel ?? "strict") === "strict" &&
+    (options.validationAction ?? "error") === "error"
+  );
+}
+
+/** Atlas answers 8000 (AtlasError) and self-managed MongoDB 13 (Unauthorized) for a missing privilege. */
+function notAllowed(err: unknown): boolean {
+  const e = err as { code?: number; message?: string };
+  return e.code === 13 || (e.code === 8000 && /not allowed/i.test(e.message ?? ""));
+}
+
 export async function migrate(db: Db): Promise<MigrationReport> {
-  const existing = new Set((await db.listCollections({}, { nameOnly: true }).toArray()).map((c) => c.name));
+  const existing = new Map(
+    (await db.listCollections({}).toArray()).map((c) => [c.name, (c as { options?: CollectionOptions }).options ?? {}]),
+  );
   const report: MigrationReport = { version: SCHEMA_VERSION, created: [], updated: [], indexesCreated: [] };
 
   for (const def of COLLECTIONS) {
@@ -29,13 +56,24 @@ export async function migrate(db: Db): Promise<MigrationReport> {
         validationAction: "error",
       });
       report.created.push(def.name);
-    } else {
-      await db.command({
-        collMod: def.name,
-        validator: def.validator,
-        validationLevel: "strict",
-        validationAction: "error",
-      });
+    } else if (!sameRules(existing.get(def.name)!, def.validator)) {
+      try {
+        await db.command({
+          collMod: def.name,
+          validator: def.validator,
+          validationLevel: "strict",
+          validationAction: "error",
+        });
+      } catch (err) {
+        if (notAllowed(err)) {
+          throw new DomainError(
+            "DB_PRIVILEGE",
+            `The database user is not allowed to change the rules of the ${def.name} collection. In Atlas › Database Access, give it the dbAdmin role on ${db.databaseName} (keep readWrite), wait a minute and run set-up again.`,
+            500,
+          );
+        }
+        throw err;
+      }
       report.updated.push(def.name);
     }
     if (def.indexes.length) {
