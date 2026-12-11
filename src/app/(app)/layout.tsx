@@ -26,13 +26,15 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   const ctx = await pageCtx();
   const sites = await userSites();
   const c = col(ctx.db);
-  const [qcQueue, openTasks] = await Promise.all([
+  const [qcQueue, openTasks, signUps] = await Promise.all([
     c.inspections.countDocuments({ siteId: ctx.site._id, status: { $ne: "COMPLETED" } }),
     c.tasks.countDocuments({ siteId: ctx.site._id, status: { $in: ["OPEN", "IN_PROGRESS"] } }),
+    // Sign-ups waiting for approval, shown on Admin to the people who can approve them.
+    can(ctx.user.role, "users.manage") ? c.users.countDocuments({ pending: true }) : Promise.resolve(0),
   ]);
   const items = NAV.filter((n) => !n.perm || n.perm.some((p) => can(ctx.user.role, p))).map(({ perm: _p, ...n }) => {
     void _p;
-    return { ...n, badge: n.href === "/quality" ? qcQueue : n.href === "/tasks" ? openTasks : undefined };
+    return { ...n, badge: n.href === "/quality" ? qcQueue : n.href === "/tasks" ? openTasks : n.href === "/admin" ? signUps || undefined : undefined };
   });
   return (
     <div className="min-h-screen">

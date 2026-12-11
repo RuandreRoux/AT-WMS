@@ -21,11 +21,13 @@ export async function POST(req: Request) {
     const address = await clientAddress();
     if (await signInBlocked(db, username, address)) return fail(429, "Too many attempts. Wait 15 minutes and try again.", "LOCKED");
     const user = await col(db).users.findOne({ username });
-    const ok = user && user.active ? await verifyPassword(password, user.passwordHash) : (await fakeVerify(), false);
+    const ok = user && (user.active || user.pending) ? await verifyPassword(password, user.passwordHash) : (await fakeVerify(), false);
     if (!ok || !user) {
       await recordFailure(db, username, address);
       return fail(401, "Wrong username or password", "BAD_LOGIN");
     }
+    // Only told to someone who knows the password they chose when signing up.
+    if (user.pending) return fail(403, "Your account is waiting for approval. Your administrator will let you know when you can sign in.", "PENDING");
     await clearFailures(db, username);
     await startSession(db, user);
     await col(db).audit.insertOne({ _id: new ObjectId(), siteId: null, action: "SIGNED_IN", entityType: "USER", entityId: user._id, entityCode: user.username, userId: user._id, userName: user.name, ip: address, at: new Date() });
